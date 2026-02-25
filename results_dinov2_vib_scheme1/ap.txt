@@ -1,0 +1,23 @@
+DINOv2-VIB (B3) — AP Results — Epoch 19
+==================================================
+SDv1.4               99.81%
+SDv1.5               99.71%
+ADM                  73.22%
+GLIDE                91.28%
+Midjourney           92.69%
+Wukong               97.63%
+VQDM                 84.94%
+BigGAN               87.38%
+biggan               84.62%
+crn                  62.37%
+deepfake             58.44%
+gaugan               84.47%
+imle                 70.42%
+san                  61.75%
+seeingdark           57.61%
+stargan              59.93%
+whichfaceisreal      73.84%
+==================================================
+GenImage Avg         90.83%
+CNN_synth Avg        68.16%
+Overall Avg          78.83%

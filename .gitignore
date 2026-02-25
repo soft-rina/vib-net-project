@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Wandb logs
+wandb/
+
+# OS
+.DS_Store
+
+# Large files that shouldn't be here
+*.pt
+*.pth
+*.7z
+*.zip

@@ -1,0 +1,16 @@
+SDv1.4: 99.98
+SDv1.5: 99.98
+ADM: 61.71
+GLIDE: 92.80
+Midjourney: 94.69
+Wukong: 99.50
+VQDM: 63.90
+biggan: 89.23
+crn: 63.67
+deepfake: 78.54
+gaugan: 89.35
+imle: 65.21
+san: 76.19
+seeingdark: 65.44
+stargan: 87.67
+whichfaceisreal: 66.48

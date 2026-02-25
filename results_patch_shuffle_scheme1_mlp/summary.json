@@ -1,0 +1,8 @@
+{
+  "genimage_mean_ap": 82.99100145348687,
+  "genimage_mean_acc": 72.81875,
+  "cnn_mean_ap": 76.80528692466402,
+  "cnn_mean_acc": 54.73165971298766,
+  "overall_mean_ap": 79.40979830522102,
+  "overall_mean_acc": 62.347276675940236
+}

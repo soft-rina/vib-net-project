@@ -1,0 +1,23 @@
+DINOv2-VIB (B3) — ACC Results — Epoch 19
+==================================================
+SDv1.4               95.97%
+SDv1.5               96.00%
+ADM                  61.94%
+GLIDE                81.20%
+Midjourney           83.58%
+Wukong               91.47%
+VQDM                 71.81%
+BigGAN               75.89%
+biggan               71.88%
+crn                  60.66%
+deepfake             57.80%
+gaugan               71.66%
+imle                 64.61%
+san                  55.71%
+seeingdark           57.22%
+stargan              58.80%
+whichfaceisreal      69.60%
+==================================================
+GenImage Avg         82.23%
+CNN_synth Avg        63.10%
+Overall Avg          72.11%

@@ -133,7 +133,7 @@ def validate(model, loader, find_thres=False):
 
 
 
-def recursively_read(rootdir, must_contain, exts=["png", "jpg", "JPEG", "jpeg", "bmp"]):
+def recursively_read(rootdir, must_contain, exts=["png", "jpg", "JPEG", "jpeg", "bmp", "PNG", "JPG"]):
     out = [] 
     for r, d, f in os.walk(rootdir):
         for file in f:
@@ -216,7 +216,10 @@ class RealFakeDataset(Dataset):
             real_list = real_list[0:max_sample]
             fake_list = fake_list[0:max_sample]
 
-        assert len(real_list) == len(fake_list)  
+        # assert len(real_list) == len(fake_list)
+        min_len = min(len(real_list), len(fake_list))
+        real_list = real_list[:min_len]
+        fake_list = fake_list[:min_len]  
 
         return real_list, fake_list
 
@@ -247,7 +250,7 @@ if __name__ == '__main__':
     parser.add_argument('--real_path', type=str, default=None, help='dir name or a pickle')
     parser.add_argument('--fake_path', type=str, default=None, help='dir name or a pickle')
     parser.add_argument('--data_mode', type=str, default='', help='wang2020 or ours')
-    parser.add_argument('--max_sample', type=int, default=100, help='only check this number of images for both fake/real')
+    parser.add_argument('--max_sample', type=int, default=None, help='only check this number of images for both fake/real')
 
     parser.add_argument('--arch', type=str, default='CLIP:ViT-L/14')
     parser.add_argument('--ckpt', type=str, default='')

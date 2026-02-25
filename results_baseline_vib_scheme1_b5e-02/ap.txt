@@ -1,0 +1,17 @@
+SDv1.4: 99.91
+SDv1.5: 99.89
+ADM: 63.06
+GLIDE: 91.48
+Midjourney: 95.36
+Wukong: 98.84
+VQDM: 69.95
+ProGAN: 93.76
+CycleGAN: 92.43
+BigGAN: 85.19
+StyleGAN: 83.84
+StarGAN: 94.04
+GauGAN: 82.44
+Deepfake: 77.02
+SAN: 70.61
+
+AVERAGE: 86.52
